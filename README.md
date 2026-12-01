@@ -121,7 +121,7 @@ Parking slots are defined once and saved in `polygons.json`. During execution, e
 **Yanamala Narayana Reddy**
 Final-year B.Tech CSE (AIML), Alliance University, Bengaluru
 
-- GitHub: [@Narayana276](https://github.com/Narayana276)
+- GitHub:https://github.com/Narayana276/AI---Enabled-Smart-Parking-System
 - Email: narayanareddy701390@gmail.com
 
 ---
